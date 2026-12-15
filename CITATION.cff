@@ -10,6 +10,7 @@ abstract: >-
 authors:
   - family-names: Derhak
     given-names: Maxim W.
+    orcid: "https://orcid.org/0000-0002-5986-7667"
 repository-code: "https://github.com/waypointcolor/wpt-onramp"
 url: "https://waypointcolor.github.io/wpt-onramp/"
 license:
@@ -31,6 +32,7 @@ references:
     authors:
       - family-names: Derhak
         given-names: Maxim W.
+        orcid: "https://orcid.org/0000-0002-5986-7667"
       - family-names: Berns
         given-names: Roy S.
     journal: "Color Research & Application"
@@ -45,6 +47,7 @@ references:
     authors:
       - family-names: Derhak
         given-names: Maxim W.
+        orcid: "https://orcid.org/0000-0002-5986-7667"
       - family-names: Berns
         given-names: Roy S.
     journal: "Color Research & Application"
@@ -59,6 +62,7 @@ references:
     authors:
       - family-names: Derhak
         given-names: Maxim W.
+        orcid: "https://orcid.org/0000-0002-5986-7667"
     institution:
       name: "Rochester Institute of Technology"
     year: 2015

@@ -149,5 +149,5 @@ along a scale; equal steps of Munsell Chroma vary in size by 10% in LSWLab. Impl
 5. Derhak MW. *Spectrally Based Material Color Equivalency: Modeling and Manipulation.* PhD dissertation, Rochester
    Institute of Technology, 2015.
 
-Licenses: the guide is CC BY 4.0 (`LICENSE-guide.md`), the code BSD 3-Clause (`LICENSE`); the data's sources and
+Licenses: the guide and this FAQ are CC BY 4.0 (`LICENSE-guide.md`), the code BSD 3-Clause (`LICENSE`); the data's sources and
 licenses are in `DATA.md`. To cite, see `CITATION.cff`.

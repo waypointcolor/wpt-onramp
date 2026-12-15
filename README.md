@@ -138,7 +138,7 @@ the Wpt matrices for 14 conditions. Python and the spreadsheet use only those fi
 
 ## License
 
-- The guide and its Technical annex: Creative Commons Attribution 4.0 (CC BY 4.0); see [LICENSE-guide.md](LICENSE-guide.md).
+- The guide and its Technical annex, the FAQ (`FAQ.md`) and `llms.txt`: Creative Commons Attribution 4.0 (CC BY 4.0); see [LICENSE-guide.md](LICENSE-guide.md).
 - The workbooks (their formulas and layout) and the code in `octave/`, `python/` and `toolbox/`: BSD 3-Clause; see [LICENSE](LICENSE).
 - The CIE data, in `toolbox/`, `excel/wpt_matrices.csv` and on the workbooks' data sheets: licensed by the CIE under CC BY-SA 4.0, with the Wpt matrices calculated from them under the same license. [DATA.md](DATA.md) lists each CIE dataset with its DOI and the sources of the other data.
 - The Munsell reflectances: measured by the University of Eastern Finland (formerly Joensuu) and corrected by Derhak and Berns (2012); see [DATA.md](DATA.md). Please credit both when using them.

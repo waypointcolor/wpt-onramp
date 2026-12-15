@@ -53,4 +53,4 @@ CAT02's by 2.26. WLab is not a color appearance model.
 - [Landing page with an animation of CIELAB and WLab across viewers and lights](https://waypointcolor.github.io/wpt-onramp/)
 - [Data sources and licenses](https://waypointcolor.github.io/wpt-onramp/DATA.md)
 
-Licenses: code BSD 3-Clause; the guide CC BY 4.0; data as listed in DATA.md.
+Licenses: code BSD 3-Clause; the guide, FAQ.md and this file CC BY 4.0 (LICENSE-guide.md); data as listed in DATA.md.
