@@ -1,0 +1,65 @@
+cff-version: 1.2.0
+message: "If you use this guide or package, please cite it as below, and the Wpt and WLab papers for the method."
+type: software
+title: "Wpt and WLab: Color Without the Fine Print. An Onramp to Material Color Equivalency (guide and companion package)"
+abstract: >-
+  A plain-language guide to Wpt (Waypoint) and WLab (Waypoint Lab), coordinates for the color of a material
+  rather than for how it measures under one light for one observer, with a Technical annex of every equation
+  and constant, and a companion package (Octave, Python, Excel) implementing the Wpt normalization, WLab,
+  material adjustment transforms (MATs) and a robustness report.
+authors:
+  - family-names: Derhak
+    given-names: Maxim W.
+repository-code: "https://github.com/waypointcolor/wpt-onramp"
+url: "https://waypointcolor.github.io/wpt-onramp/"
+license:
+  - BSD-3-Clause
+  - CC-BY-4.0
+keywords:
+  - color science
+  - colorimetry
+  - material color equivalency
+  - Wpt
+  - WLab
+  - material adjustment transform
+  - color difference
+  - metamerism
+  - color inconstancy
+references:
+  - type: article
+    title: "Introducing Wpt (Waypoint): a color equivalency representation for defining a material adjustment transform"
+    authors:
+      - family-names: Derhak
+        given-names: Maxim W.
+      - family-names: Berns
+        given-names: Roy S.
+    journal: "Color Research & Application"
+    year: 2015
+    volume: 40
+    issue: "6"
+    start: 535
+    end: 549
+    doi: "10.1002/col.21928"
+  - type: article
+    title: "Introducing WLab: going from Wpt (Waypoint) to a uniform material color equivalency space"
+    authors:
+      - family-names: Derhak
+        given-names: Maxim W.
+      - family-names: Berns
+        given-names: Roy S.
+    journal: "Color Research & Application"
+    year: 2015
+    volume: 40
+    issue: "6"
+    start: 550
+    end: 563
+    doi: "10.1002/col.21933"
+  - type: thesis
+    title: "Spectrally Based Material Color Equivalency: Modeling and Manipulation"
+    authors:
+      - family-names: Derhak
+        given-names: Maxim W.
+    institution:
+      name: "Rochester Institute of Technology"
+    year: 2015
+    thesis-type: "PhD dissertation"

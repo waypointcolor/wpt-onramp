@@ -1,0 +1,56 @@
+# Wpt and WLab
+
+> Wpt (Waypoint) and WLab (Waypoint Lab) are coordinates for the color of a material rather than for how it measures
+> under one light for one observer. Wpt turns any observer's three responses (XYZ, cone responses, camera RGB) into
+> material coordinates W, p, t with one 3 × 3 matrix per observing condition (observer + light), so that the same
+> materials land in nearly the same place whatever the light and observer. WLab reshapes Wpt so that straight-line
+> distance (ΔE_WLab) works as a color difference of familiar ΔE size. A material adjustment transform (MAT) carries
+> color values between lights and observers through Wpt. Use them when a comparison crosses lights, observers or
+> devices; keep CIELAB and ΔE00 for work under one light.
+
+Key facts for checking an implementation: a spectrally flat 50% gray gives WLab (76.07, 0, 0) under every light;
+white gives Wpt (100, 0, 0) in every condition; Munsell 5PB 5/6, CIE 1931 (2°) observer under D65, 380–780 nm at
+5 nm, gives XYZ (18.9333, 19.8096, 37.8300), Wpt (19.77, 2.45, −27.13), WLab (51.57, 2.06, −22.79). Over 1,600
+Munsell colors from illuminant A to D65 (CIE 1931), the Wpt MAT's predictions are off by ΔE00 1.09 on average and
+CAT02's by 2.26. WLab is not a color appearance model.
+
+## Docs
+
+- [Questions and worked answers](https://waypointcolor.github.io/wpt-onramp/FAQ.md): what Wpt, WLab and a MAT are, XYZ to WLab step by step with a worked example and the D65 matrix, how to check an implementation, WLab against CIELAB and ΔE00, MAT against CAT, cameras and custom observers
+- [The guide, Wpt and WLab: Color Without the Fine Print (Markdown)](https://waypointcolor.github.io/wpt-onramp/WLab-Color-Without-the-Fine-Print.md): a plain-language onramp to material color equivalency, with a Technical annex giving every equation and constant (A.3 the Wpt normalization, A.4 the reference coordinates, A.5 WLab and LSWLab both ways, A.7 MATs and observer conversion)
+- [The guide as PDF](https://waypointcolor.github.io/wpt-onramp/WLab-Color-Without-the-Fine-Print.pdf)
+- [How to cite](https://waypointcolor.github.io/wpt-onramp/CITATION.cff)
+
+## Code
+
+- [wlab](https://github.com/waypointcolor/wlab): TypeScript implementation of Wpt, WLab, LSWLab, MATs, CATs, CIELAB and CIEDE2000, CAM16-UCS and the CIE 2006 observer model; no dependencies; tested against the Python reference values (`test/vectors.json`)
+- [wpt-onramp, the companion package](https://github.com/waypointcolor/wpt-onramp): Octave toolbox and examples, Python module (`python/wptonramp.py`), Excel calculator, robustness and normalization workbooks; the three implementations agree to 1e-9 on the matrices
+
+## Tools in a browser (nothing sent anywhere)
+
+- [Robustness report: will a match hold?](https://waypointcolor.github.io/wpt-onramp/WLab-robustness-report.html): spectra of a standard and its samples in, ΔE_WLab of each sample under each light out, with a reading guide and a printable report
+- [Waypoint Labs, start here](https://waypointcolor.github.io/wpt-onramp/labs/start.html): the question each lab takes up, the ideas they share, familiar terms beside their material color counterparts
+- [Wpt normalization and MATs](https://waypointcolor.github.io/wpt-onramp/labs/normalization.html): the normalization of any sensors and light, its four steps, the MAT to another condition and how well it predicts beside CATs
+- [WLab and color differences](https://waypointcolor.github.io/wpt-onramp/labs/differences.html): ΔE_WLab beside ΔE00 for pairs measured in one condition
+- [Uniformity and hue](https://waypointcolor.github.io/wpt-onramp/labs/uniformity.html): Munsell loci in WLab, CIELAB and CAM16-UCS, constant hue, the object color solid of two conditions
+- [Materials across lights and observers](https://waypointcolor.github.io/wpt-onramp/labs/objects.html): Wpt shift manifolds, pairs compared condition by condition, metamerism and color inconstancy metrics
+- [Metamers and material color equivalency](https://waypointcolor.github.io/wpt-onramp/labs/metamers.html): metamers made with metameric blacks, how far they part, a realistic reflectance for given color values
+- [Observers for observing conditions](https://waypointcolor.github.io/wpt-onramp/labs/observer.html): converting an observer with a MAT, the closest CIE 2006 observer, observer metrics, iccMAX encoding profiles
+- [Profiles: a display for any observer](https://waypointcolor.github.io/wpt-onramp/labs/profiles.html): spectral display profiles in iccMAX and version 4 profiles for any observer, with the ICC's iccDEV tools running in the page
+- [Lighting](https://waypointcolor.github.io/wpt-onramp/labs/lighting.html): how alike two lights render materials (IRE) beside CCT, CIE 13.3 Ra and CIE 224 / TM-30 Rf and Rg
+- [Comparing MATs and CATs](https://waypointcolor.github.io/wpt-onramp/labs/bench.html): the MAT beside Bradford, CAT02 and von Kries over many lights and materials
+- [Large and small color differences](https://waypointcolor.github.io/wpt-onramp/labs/large-small.html): WLab (near matches, like ΔE00) beside LSWLab (large steps, like ΔE*ab)
+
+## Papers
+
+- [Introducing Wpt (Waypoint), Color Research & Application 2015;40(6):535–549](https://doi.org/10.1002/col.21928)
+- [Introducing WLab, Color Research & Application 2015;40(6):550–563](https://doi.org/10.1002/col.21933)
+- [Waypoint shift manifolds, Color Research & Application 2020;45(3):380–392](https://doi.org/10.1002/col.22477)
+- [Wpt shift manifold difference metrics, Color Research & Application 2020;45(6):1005–1022](https://doi.org/10.1002/col.22554)
+
+## Optional
+
+- [Landing page with an animation of CIELAB and WLab across viewers and lights](https://waypointcolor.github.io/wpt-onramp/)
+- [Data sources and licenses](https://waypointcolor.github.io/wpt-onramp/DATA.md)
+
+Licenses: code BSD 3-Clause; the guide CC BY 4.0; data as listed in DATA.md.

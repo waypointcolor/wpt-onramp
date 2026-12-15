@@ -14,6 +14,7 @@ that implements it here.
 - **The web page:** [index.html](index.html), the short version and two interactive demos, online at [waypointcolor.github.io/wpt-onramp](https://waypointcolor.github.io/wpt-onramp/) (or download it and open it)
 - **The robustness report in a browser:** [WLab-robustness-report.html](WLab-robustness-report.html), online at [waypointcolor.github.io/wpt-onramp/WLab-robustness-report.html](https://waypointcolor.github.io/wpt-onramp/WLab-robustness-report.html) (or download it and open it; nothing to install)
 - **The TypeScript implementation:** [wlab](https://github.com/waypointcolor/wlab), which both web pages are built on
+- **In plain text, for tools and AI agents:** [llms.txt](llms.txt) (what is here, in one page), [FAQ.md](FAQ.md) (questions and worked answers, with values to check an implementation against), and [CITATION.cff](CITATION.cff) (how to cite)
 
 ## What is here
 
