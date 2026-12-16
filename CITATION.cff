@@ -11,6 +11,9 @@ authors:
   - family-names: Derhak
     given-names: Maxim W.
     orcid: "https://orcid.org/0000-0002-5986-7667"
+version: "1.0"
+date-released: 2026-12-16
+doi: "10.5281/zenodo.25260993"
 repository-code: "https://github.com/waypointcolor/wpt-onramp"
 url: "https://waypointcolor.github.io/wpt-onramp/"
 license:

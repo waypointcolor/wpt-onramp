@@ -150,4 +150,5 @@ along a scale; equal steps of Munsell Chroma vary in size by 10% in LSWLab. Impl
    Institute of Technology, 2015.
 
 Licenses: the guide and this FAQ are CC BY 4.0 (`LICENSE-guide.md`), the code BSD 3-Clause (`LICENSE`); the data's sources and
-licenses are in `DATA.md`. To cite, see `CITATION.cff`.
+licenses are in `DATA.md`. To cite the guide and package: DOI [10.5281/zenodo.25260993](https://doi.org/10.5281/zenodo.25260993), which always points to the latest version; details in
+`CITATION.cff`.
