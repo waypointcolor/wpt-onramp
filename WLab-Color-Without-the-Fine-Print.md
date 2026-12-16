@@ -4,6 +4,8 @@
 
 Maxim W. Derhak (PhD) — October 22, 2026; revised November 23, 2026
 
+DOI: [https://doi.org/10.5281/zenodo.25260993](https://doi.org/10.5281/zenodo.25260993)
+
 ## Why this guide exists
 
 This guide is an onramp to a different way of describing color: by the *material* (a paint, an ink, a fabric, a plastic) rather than by how it measures under one light for one viewer. It leads to Wpt (pronounced "Waypoint"), which describes the material, and WLab (Waypoint Lab), which reshapes Wpt so that distances read like familiar ΔE color differences, and then to what they make possible: carrying measurements between lights and viewers, and judging whether a match will hold. Both are introduced properly once the groundwork is in place.
