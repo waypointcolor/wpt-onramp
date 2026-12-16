@@ -16,6 +16,7 @@ CAT02's by 2.26. WLab is not a color appearance model.
 
 ## Docs
 
+- [Everything in one file](https://waypointcolor.github.io/wpt-onramp/llms-full.txt): the guide with its Technical annex and the FAQ, as one plain-text file
 - [Questions and worked answers](https://waypointcolor.github.io/wpt-onramp/FAQ.md): what Wpt, WLab and a MAT are, XYZ to WLab step by step with a worked example and the D65 matrix, how to check an implementation, WLab against CIELAB and ΔE00, MAT against CAT, cameras and custom observers
 - [The guide, Wpt and WLab: Color Without the Fine Print (Markdown)](https://waypointcolor.github.io/wpt-onramp/WLab-Color-Without-the-Fine-Print.md): a plain-language onramp to material color equivalency, with a Technical annex giving every equation and constant (A.3 the Wpt normalization, A.4 the reference coordinates, A.5 WLab and LSWLab both ways, A.7 MATs and observer conversion)
 - [The guide as PDF](https://waypointcolor.github.io/wpt-onramp/WLab-Color-Without-the-Fine-Print.pdf)
