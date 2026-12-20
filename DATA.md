@@ -73,5 +73,5 @@ They are not distributed here. To run `ex02`, place them in `data/` as described
 `ex06` shows the same effect with a metameric twin built from the included Munsell data.
 
 The Waypoint Labs pages (`labs/`) carry a different chart: a ColorChecker Digital SG (140 patches), measured by
-Roy S. Berns and used with his permission (`labs/data/objects/colorchecker-sg.json`; see the `wlab` package's
+Dave Wyble, provided by Roy S. Berns and used with his permission (`labs/data/objects/colorchecker-sg.json`; see the `wlab` package's
 DATA.md). Those measurements are not the ColorChecker spectra above, and they are not used by the guide's examples.
